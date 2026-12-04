@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Scriptly</string>
+    <string name="widget_desc">Виджет, который рисует ваш JavaScript</string>
+</resources>
